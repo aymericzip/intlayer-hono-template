@@ -5,16 +5,16 @@
   "scripts": {
     "build": "intlayer build",
     "dev": "bun run --watch src/index.ts",
-    "start": "node dist/index.js"
+    "start": "bun src/index.ts"
   },
   "dependencies": {
-    "@hono/node-server": "2.0.8",
+    "@hono/node-server": "2.1.13",
     "hono": "4.12.27",
-    "hono-intlayer": "latest",
-    "intlayer": "latest"
+    "hono-intlayer": "canary",
+    "intlayer": "canary"
   },
   "devDependencies": {
-    "@types/node": "26.1.0",
-    "typescript": "6.0.3"
+    "@types/node": "^26",
+    "typescript": "7.1.2"
   }
 }
